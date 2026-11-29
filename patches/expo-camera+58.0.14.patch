@@ -1,0 +1,10 @@
+diff --git a/node_modules/expo-camera/android/src/main/java/expo/modules/camera/ExpoCameraView.kt b/node_modules/expo-camera/android/src/main/java/expo/modules/camera/ExpoCameraView.kt
+--- a/node_modules/expo-camera/android/src/main/java/expo/modules/camera/ExpoCameraView.kt
++++ b/node_modules/expo-camera/android/src/main/java/expo/modules/camera/ExpoCameraView.kt
+@@ -137,4 +137,6 @@ class ExpoCameraView(
+   private var previewView = PreviewView(context).apply {
++    // Keep the camera preview in the clipped React Native dialog hierarchy.
++    implementationMode = PreviewView.ImplementationMode.COMPATIBLE
+     elevation = 0f
+   }
+   private val scope = CoroutineScope(

@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "KasirBon App",
+    "slug": "kasirbon-app",
+    "version": "1.2.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F7F2",
+    "android": {
+      "package": "com.kasirbon.app",
+      "versionCode": 4
+    },
+    "ios": {
+      "bundleIdentifier": "com.kasirbon.app",
+      "supportsTablet": true,
+      "buildNumber": "4"
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "KasirBon App",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan KasirBon memakai kamera untuk memindai barcode barang.",
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png"
+  }
+}
